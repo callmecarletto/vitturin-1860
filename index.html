@@ -3,9 +3,255 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>In preparazione</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Georgia,serif;background:#f6f1e8;color:#2b2620}</style>
+<title>Vitturin 1860 · Recco · la focaccia col formaggio e il mare di Liguria</title>
+<meta name="description" content="Vitturin 1860, ristorante storico di Recco: focaccia col formaggio, cucina ligure e di mare, opzioni senza glutine. Via dei Giustiniani 48, Recco (GE).">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#10233a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--golfo:#10233a;--golfo2:#1b3556;--tov:#fbfaf6;--oro:#d9a441;--oro2:#f0cf86;--mattone:#a4472f;--ink:#1d232b;--muted:#5d6670;--line:#e2ddd1;--sabbia:#f3eee3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--tov);color:var(--ink);font:400 1.02rem/1.7 Karla,system-ui,sans-serif;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.02}
+.wrap{width:min(1160px,100% - 2.4rem);margin-inline:auto}
+.k{font:700 .7rem/1.3 Karla,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--mattone)}
+.demo{background:#08131f;color:#c3ccd6;font-size:.74rem;text-align:center;padding:.45rem 1rem}
+.demo b{color:#fff;font-weight:600}
+[data-en]{}
+/* nav */
+.nav{position:absolute;z-index:5;left:0;right:0;top:32px}
+.nv{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;color:#fff}
+.mark{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.seal{width:50px;height:50px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:grid;place-items:center;font:500 .95rem Cormorant,serif;letter-spacing:.05em}
+.mark b{font:500 1.5rem Cormorant,serif;letter-spacing:.06em}
+.rt{display:flex;align-items:center;gap:.8rem}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.5);border-radius:99px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:700 .75rem Karla;padding:.45rem .7rem;cursor:pointer;letter-spacing:.08em;opacity:.7}
+.lang button.on{background:#fff;color:var(--golfo);opacity:1}
+.tl{display:inline-flex;align-items:center;gap:.45rem;background:var(--oro);color:var(--golfo);font-weight:700;text-decoration:none;font-size:.88rem;padding:.6rem 1rem;border-radius:99px}
+.tl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:560px){.tl span{display:none}.mark b{font-size:1.2rem}.seal{width:42px;height:42px;font-size:.8rem}}
+/* hero */
+.hero{position:relative;min-height:94vh;min-height:94svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--golfo)}
+.hero video,.hero .po{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,19,31,.55),rgba(8,19,31,.15) 40%,rgba(8,19,31,.82))}
+.hb{position:relative;z-index:2;padding-bottom:4rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end}
+.yr{font:400 clamp(6rem,20vw,15rem)/.8 Cormorant,serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.85)}
+.hero h1{font-size:clamp(2.2rem,5vw,3.8rem);max-width:15ch;margin-top:1rem}
+.hero p{max-width:31rem;margin-top:1rem;color:#dfe6ee;font-size:1.08rem}
+.age{text-align:right;border-left:1px solid rgba(255,255,255,.35);padding-left:1.6rem}
+.age b{display:block;font:500 4rem/1 Cormorant,serif;color:var(--oro2)}
+.age span{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:#c3ccd6}
+@media(max-width:760px){.hb{grid-template-columns:1fr}.age{text-align:left;border-left:0;border-top:1px solid rgba(255,255,255,.35);padding:1rem 0 0}}
+section{padding:6rem 0}
+.h2{font-size:clamp(2.3rem,5vw,3.8rem);margin:.5rem 0 1rem;color:var(--golfo)}
+.p{color:var(--muted);max-width:38rem}
+/* focaccia */
+.fc{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.fphoto{position:relative;aspect-ratio:1;border-radius:50%;background:#ddd center/cover;box-shadow:0 0 0 14px var(--sabbia),0 0 0 15px var(--line),0 40px 70px -30px rgba(0,0,0,.45)}
+.fphoto .igp{position:absolute;right:4%;top:6%;width:104px;height:104px;border-radius:50%;background:var(--golfo);color:var(--oro2);display:grid;place-items:center;text-align:center;font:600 .72rem/1.25 Karla;letter-spacing:.1em;text-transform:uppercase;transform:rotate(-8deg)}
+.gest{list-style:none;counter-reset:g;margin-top:2rem;display:grid;gap:1.1rem}
+.gest li{counter-increment:g;display:grid;grid-template-columns:52px 1fr;gap:1rem;align-items:start}
+.gest li::before{content:counter(g);width:52px;height:52px;border-radius:50%;border:1px solid var(--oro);display:grid;place-items:center;font:500 1.5rem Cormorant,serif;color:var(--mattone)}
+.gest b{font:600 1.3rem Cormorant,serif;display:block;color:var(--golfo)}
+.gest span{color:var(--muted);font-size:.95rem}
+@media(max-width:860px){.fc{grid-template-columns:1fr;gap:3rem}.fphoto{width:min(420px,88%);justify-self:center}}
+/* mare */
+.mare{background:var(--golfo);color:#e6ecf2;padding:0}
+.mg{display:grid;grid-template-columns:1.1fr .9fr;min-height:600px}
+.mg .ph{background:#234 center/cover}
+.mg .tx{padding:5rem 4rem;display:flex;flex-direction:column;justify-content:center}
+.mare .h2{color:#fff}.mare .p{color:#b7c3cf}.mare .k{color:var(--oro2)}
+.menu{list-style:none;margin-top:1.8rem;border-top:1px solid rgba(255,255,255,.15)}
+.menu li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.menu b{font:500 1.25rem Cormorant,serif;color:#fff}
+.menu span{font-size:.85rem;color:#9fb0c1;text-align:right}
+@media(max-width:860px){.mg{grid-template-columns:1fr}.mg .ph{min-height:300px}.mg .tx{padding:3.6rem 1.4rem}}
+/* capponadda */
+.cap{background:var(--sabbia)}
+.cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.ingr{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.6rem}
+.ingr span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:.45rem .9rem;font-size:.88rem}
+.ingr span b{color:var(--mattone);font-weight:600}
+.quote{font:italic 500 clamp(1.5rem,2.6vw,2.1rem)/1.3 Cormorant,serif;color:var(--golfo);border-left:2px solid var(--oro);padding-left:1.4rem}
+.quote small{display:block;font:600 .78rem Karla;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:1rem;font-style:normal}
+@media(max-width:860px){.cg{grid-template-columns:1fr;gap:2.4rem}}
+/* plus */
+.plus{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.6rem}
+.pl{border:1px solid var(--line);border-radius:4px;padding:1.6rem;background:#fff}
+.pl h3{font-size:1.5rem;color:var(--golfo);margin:.5rem 0 .3rem}
+.pl p{font-size:.93rem;color:var(--muted)}
+.pl .ic{width:42px;height:42px;border-radius:50%;background:var(--sabbia);display:grid;place-items:center}
+.pl svg{width:22px;height:22px;fill:none;stroke:var(--mattone);stroke-width:1.7}
+@media(max-width:860px){.plus{grid-template-columns:1fr}}
+/* info */
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.hrs{list-style:none;margin-top:1.4rem;border-top:1px solid var(--line)}
+.hrs li{display:flex;justify-content:space-between;padding:.7rem .6rem;border-bottom:1px solid var(--line);font-size:.95rem}
+.hrs li.today{background:var(--sabbia);font-weight:700}
+.hrs .c{color:var(--mattone)}
+.now{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.2rem;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;background:#2f7a55;box-shadow:0 0 0 4px rgba(47,122,85,.18)}
+.dot.off{background:var(--mattone);box-shadow:0 0 0 4px rgba(164,71,47,.18)}
+.map{border-radius:4px;overflow:hidden;border:1px solid var(--line);min-height:360px;margin-top:1.4rem}
+.map iframe{width:100%;height:360px;border:0}
+.note{margin-top:1rem;font-size:.85rem;color:var(--muted);font-style:italic}
+@media(max-width:860px){.ig{grid-template-columns:1fr}}
+.band{height:46vh;min-height:280px;background:#123 center/cover fixed}
+@media(max-width:860px){.band{background-attachment:scroll}}
+footer{background:#08131f;color:#aeb9c5;padding:3.4rem 0 6rem;font-size:.9rem}
+.ft{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer h3{color:#fff;font-size:1.8rem;margin-bottom:.3rem}
+footer a{color:var(--oro2)}
+.made{margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.1);font-size:.78rem;color:#7d8996}
+.fab{position:fixed;right:14px;bottom:14px;z-index:60;display:none;align-items:center;gap:.5rem;background:var(--oro);color:var(--golfo);font-weight:700;text-decoration:none;padding:.95rem 1.2rem;border-radius:99px;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+.fab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:700px){.fab{display:inline-flex}section{padding:4.2rem 0}}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
 </head>
-<body><p>In preparazione</p></body>
+<body>
+<div class="demo"><b>Anteprima proposta da Carlo Popescu</b> · non ufficiale</div>
+
+<header class="hero" id="top">
+  <img class="po" src="assets/hero.jpg" alt="">
+  <video id="hv" muted playsinline loop autoplay preload="metadata" poster="assets/hero.jpg" aria-hidden="true"></video>
+  <div class="nav"><div class="wrap nv">
+    <a class="mark" href="#top"><span class="seal">1860</span><b>VITTURIN</b></a>
+    <div class="rt">
+      <div class="lang"><button class="on" data-l="it">IT</button><button data-l="en">EN</button></div>
+      <a class="tl" href="tel:+390185720225"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-it="Prenota" data-en="Book">Prenota</span></a>
+    </div>
+  </div></div>
+  <div class="wrap hb">
+    <div>
+      <div class="yr" aria-hidden="true">1860</div>
+      <h1 data-it="A Recco, a tavola dal 1860." data-en="In Recco, at the table since 1860.">A Recco, a tavola dal 1860.</h1>
+      <p data-it="Il più antico dei locali storici di Recco. La focaccia col formaggio, il pesto, il pesce del golfo: la cucina ligure come si fa qui da generazioni." data-en="The oldest of Recco's historic restaurants. Cheese focaccia, pesto and fish from the gulf: Ligurian cooking, the way it has been done here for generations.">Il più antico dei locali storici di Recco. La focaccia col formaggio, il pesto, il pesce del golfo: la cucina ligure come si fa qui da generazioni.</p>
+    </div>
+    <div class="age"><b id="anni">166</b><span data-it="anni a tavola" data-en="years at the table">anni a tavola</span></div>
+  </div>
+</header>
+
+<section id="focaccia">
+  <div class="wrap fc">
+    <div class="fphoto rv" style="background-image:url(assets/s4.jpg)" role="img" aria-label="Focaccia col formaggio"><div class="igp">Focaccia<br>di Recco<br>col formaggio</div></div>
+    <div>
+      <div class="k rv" data-it="Il piatto di Recco" data-en="Recco's signature dish">Il piatto di Recco</div>
+      <h2 class="h2 rv" data-it="La focaccia col formaggio, in quattro gesti." data-en="Cheese focaccia, in four gestures.">La focaccia col formaggio, in quattro gesti.</h2>
+      <p class="p rv" data-it="Non è una focaccia ripiena e non è una pizza. È un rito che a Recco si ripete da più di un secolo, e che da Vitturin trovate in tavola ogni giorno." data-en="It is not a stuffed focaccia and it is not a pizza. It is a ritual repeated in Recco for over a century, and at Vitturin it is on the table every day.">Non è una focaccia ripiena e non è una pizza. È un rito che a Recco si ripete da più di un secolo, e che da Vitturin trovate in tavola ogni giorno.</p>
+      <ol class="gest rv">
+        <li><div><b data-it="L'impasto" data-en="The dough">L'impasto</b><span data-it="Farina, acqua, olio extravergine ligure e sale. Senza lievito." data-en="Flour, water, Ligurian olive oil and salt. No yeast.">Farina, acqua, olio extravergine ligure e sale. Senza lievito.</span></div></li>
+        <li><div><b data-it="La sfoglia" data-en="The sheet">La sfoglia</b><span data-it="Tirata a mano finché non diventa quasi trasparente." data-en="Stretched by hand until it is almost transparent.">Tirata a mano finché non diventa quasi trasparente.</span></div></li>
+        <li><div><b data-it="Il formaggio" data-en="The cheese">Il formaggio</b><span data-it="Fiocchi di formaggio fresco e cremoso tra due veli di pasta." data-en="Dollops of fresh creamy cheese between two thin veils of dough.">Fiocchi di formaggio fresco e cremoso tra due veli di pasta.</span></div></li>
+        <li><div><b data-it="Il forno" data-en="The oven">Il forno</b><span data-it="Pochi minuti a fuoco altissimo: dorata sopra, filante dentro." data-en="A few minutes at very high heat: golden on top, melting inside.">Pochi minuti a fuoco altissimo: dorata sopra, filante dentro.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="mare" id="mare">
+  <div class="mg">
+    <div class="ph" style="background-image:url(assets/s1.jpg)" role="img" aria-label="Recco e il suo golfo"></div>
+    <div class="tx">
+      <div class="k rv" data-it="Il mare nel piatto" data-en="The sea on your plate">Il mare nel piatto</div>
+      <h2 class="h2 rv" data-it="Tradizione ligure, pesce del golfo." data-en="Ligurian tradition, fish from the gulf.">Tradizione ligure, pesce del golfo.</h2>
+      <p class="p rv" data-it="Accanto alla focaccia, i classici della Liguria e il pesce, anche in versioni più creative, con una carta di vini liguri." data-en="Alongside the focaccia: Ligurian classics and fish, also in more creative versions, with a list of Ligurian wines.">Accanto alla focaccia, i classici della Liguria e il pesce, anche in versioni più creative, con una carta di vini liguri.</p>
+      <ul class="menu rv">
+        <li><b>Trofiette al pesto</b><span data-it="basilico genovese" data-en="Genoese basil">basilico genovese</span></li>
+        <li><b>Cappon magro</b><span data-it="il grande piatto di festa ligure" data-en="Liguria's festive seafood salad">il grande piatto di festa ligure</span></li>
+        <li><b>Spaghetti alle vongole</b><span data-it="semplici e di mare" data-en="simple, from the sea">semplici e di mare</span></li>
+        <li><b>Capponadda</b><span data-it="la versione sostenibile di Vitturin" data-en="Vitturin's sustainable version">la versione sostenibile di Vitturin</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cap" id="capponadda">
+  <div class="wrap cg">
+    <div>
+      <div class="k rv" data-it="Una ricetta che racconta" data-en="A recipe that tells a story">Una ricetta che racconta</div>
+      <h2 class="h2 rv" data-it="La Capponadda, il pane dei naviganti." data-en="Capponadda, the sailors' bread.">La Capponadda, il pane dei naviganti.</h2>
+      <p class="p rv" data-it="Le gallette del marinaio, il pane secco che i genovesi portavano per mare, condite con la Liguria intera. E al posto del tonno la lampuga di stagione, per rispettare il mare da cui viviamo." data-en="Sailors' biscuits, the dry bread Genoese seamen took on long voyages, dressed with all of Liguria. And instead of tuna, seasonal dolphinfish, out of respect for the sea we live by.">Le gallette del marinaio, il pane secco che i genovesi portavano per mare, condite con la Liguria intera. E al posto del tonno la lampuga di stagione, per rispettare il mare da cui viviamo.</p>
+      <div class="ingr rv">
+        <span><b>Olive taggiasche</b> dei nostri uliveti</span>
+        <span><b>Acciughe</b> di Camogli</span>
+        <span><b>Aglio</b> di Vessalico</span>
+        <span><b>Basilico</b> genovese DOP</span>
+        <span><b>Olio</b> Riviera Ligure DOP</span>
+        <span><b>Lampuga</b> di stagione</span>
+      </div>
+    </div>
+    <div class="quote rv">“Il pane antico dei naviganti genovesi.”<small data-it="Dalla ricetta di Vitturin per Genova Liguria Gourmet" data-en="From Vitturin's recipe for Genova Liguria Gourmet">Dalla ricetta di Vitturin per Genova Liguria Gourmet</small></div>
+  </div>
+</section>
+
+<div class="band" style="background-image:url(assets/s3.jpg)" role="img" aria-label="Il Golfo Paradiso al tramonto"></div>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="k rv" data-it="Per tutti" data-en="For everyone">Per tutti</div>
+    <h2 class="h2 rv" data-it="A tavola, fuori o a casa vostra." data-en="Inside, outside or at home.">A tavola, fuori o a casa vostra.</h2>
+    <div class="plus">
+      <div class="pl rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5M7 21h10"/></svg></div><h3 data-it="Senza glutine" data-en="Gluten-free">Senza glutine</h3><p data-it="Proposte senza glutine in carta: chiedete in sala, vi consigliamo noi." data-en="Gluten-free options on the menu: just ask our staff.">Proposte senza glutine in carta: chiedete in sala, vi consigliamo noi.</p></div>
+      <div class="pl rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3 data-it="Tavoli all'aperto" data-en="Outdoor tables">Tavoli all'aperto</h3><p data-it="Con la bella stagione si mangia fuori, nell'aria del mare." data-en="In the warm season, eat outside in the sea air.">Con la bella stagione si mangia fuori, nell'aria del mare.</p></div>
+      <div class="pl rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13zM8 8V6a4 4 0 0 1 8 0v2"/></svg></div><h3 data-it="Da asporto" data-en="Takeaway">Da asporto</h3><p data-it="La focaccia si porta anche via: chiamate e la trovate pronta." data-en="Focaccia to take away: call ahead and it will be ready.">La focaccia si porta anche via: chiamate e la trovate pronta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="info" style="padding-top:0">
+  <div class="wrap ig">
+    <div>
+      <div class="k rv" data-it="Orari" data-en="Opening hours">Orari</div>
+      <h2 class="h2 rv" data-it="Quando ci trovate." data-en="When to find us.">Quando ci trovate.</h2>
+      <div class="now rv"><span class="dot" id="dot"></span><span id="stato"></span></div>
+      <ul class="hrs rv" id="hrs"></ul>
+    </div>
+    <div>
+      <div class="k rv" data-it="Dove siamo" data-en="Where we are">Dove siamo</div>
+      <h2 class="h2 rv">Via dei Giustiniani 48, Recco</h2>
+      <p class="p rv" data-it="Nel centro di Recco, a pochi minuti da Camogli e dal Golfo Paradiso." data-en="In the centre of Recco, a few minutes from Camogli and the Golfo Paradiso.">Nel centro di Recco, a pochi minuti da Camogli e dal Golfo Paradiso.</p>
+      <div class="map rv"><iframe loading="lazy" title="Mappa" src="https://maps.google.com/maps?q=Via%20dei%20Giustiniani%2048%2C%2016036%20Recco&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><h3>Vitturin 1860</h3><p>Via dei Giustiniani 48, 16036 Recco (GE)</p></div>
+      <div><p><span data-it="Prenotazioni" data-en="Bookings">Prenotazioni</span>: <a href="tel:+390185720225">0185 720225</a><br><a href="mailto:vitturin@libero.it">vitturin@libero.it</a></p></div>
+    </div>
+    <p class="made">Anteprima non ufficiale realizzata da Carlo Popescu come proposta. Informazioni da fonti pubbliche, da verificare con il ristorante. Foto e video di esempio da archivi gratuiti, da sostituire con i vostri.</p>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390185720225"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-it="Prenota un tavolo" data-en="Book a table">Prenota un tavolo</span></a>
+
+<script>
+(function(){var v=document.getElementById('hv');v.src=(window.innerWidth<700?'assets/hero-m.mp4':'assets/hero.mp4');var p=v.play();if(p&&p.catch)p.catch(function(){});})();
+document.getElementById('anni').textContent=new Date().getFullYear()-1860;
+var L='it',D={it:["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"],en:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]};
+var T={it:{today:'oggi',closed:'chiuso',open:'Aperto ora, fino alle ',next:'Oggi apriamo alle ',done:'Per oggi abbiamo chiuso: a domani',rest:'Oggi è lunedì: giorno di riposo'},en:{today:'today',closed:'closed',open:'Open now, until ',next:'Today we open at ',done:'Closed for today: see you tomorrow',rest:'Monday is our day off'}};
+var H=[[[12,0,15,0],[19,0,23,0]],[],[[12,0,15,0],[19,0,23,0]],[[12,0,15,0],[19,0,23,0]],[[12,0,15,0],[19,0,23,0]],[[12,0,15,0],[19,0,23,0]],[[12,0,15,0],[19,0,23,0]]];
+function f(h,m){return h+':'+(m<10?'0':'')+m}
+function hours(){var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Rome'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),ul=document.getElementById('hrs');ul.innerHTML='';
+[1,2,3,4,5,6,0].forEach(function(k){var li=document.createElement('li');if(k==d)li.className='today';var s=H[k].length?H[k].map(function(r){return f(r[0],r[1])+'–'+f(r[2],r[3])}).join(' · '):'<span class="c">'+T[L].closed+'</span>';li.innerHTML='<span>'+D[L][k]+(k==d?' · '+T[L].today:'')+'</span><span>'+s+'</span>';ul.appendChild(li)});
+var st=document.getElementById('stato'),dot=document.getElementById('dot'),r=H[d],op=null,nx=null;dot.classList.remove('off');
+r.forEach(function(x){var a=x[0]*60+x[1],b=x[2]*60+x[3];if(t>=a&&t<b)op=x;else if(t<a&&!nx)nx=x});
+if(op)st.textContent=T[L].open+f(op[2],op[3]);else if(nx)st.textContent=T[L].next+f(nx[0],nx[1]);else{st.textContent=r.length?T[L].done:T[L].rest;dot.classList.add('off')}}
+hours();
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){L=b.dataset.l;document.documentElement.lang=L;
+document.querySelectorAll('.lang button').forEach(function(x){x.classList.toggle('on',x==b)});
+document.querySelectorAll('[data-'+L+']').forEach(function(el){el.textContent=el.getAttribute('data-'+L)});hours();})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body>
 </html>
